@@ -926,6 +926,16 @@ mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
 
 <p class=MsoNormal><o:p>&nbsp;</o:p></p>
 
+Objetivos deste Projeto
+ESPECÍFICO: Desenvolver um portfólio sobre o desenvolvedor Eduardo Feitosa, incluindo suas habilidades, projetos realizados e cursos extracurriculares.
+
+MENSURAVEL: Criar uma Landing Page que possa aumentar a visibilidade do desenvolvedor para as empresas
+
+RELEVANTE: O projeto responde à demanda do cliente, de aumentar a visibilidade do desenvolvedor para as empresas, de modo que fique claro as habilidades, projetos realizados e cursos realizados pelo cliente.
+
+TEMPORAL: Desenvolvimento Final será no período de 1 mês, com fases de programação e lançamento finalizados
+
+
 <!--EndFragment-->
 </body>
 
