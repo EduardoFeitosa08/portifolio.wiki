@@ -914,18 +914,6 @@ Data | Autor | Nota da Revisão | Versão
 29/10/2025 | Eduardo   Feitosa | Landing   Page Responsiva | 3.0
 30/10/2025 | Eduardo   Feitosa | GitPages habilitado | 3.1
 
-
-
-<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
-font-family:"Times New Roman",serif;mso-fareast-font-family:"Times New Roman"'><o:p>&nbsp;</o:p></span></p>
-
-<p class=MsoNormal style='line-height:normal'><span style='font-size:12.0pt;
-mso-fareast-font-family:"Times New Roman";color:black;background:white'>Total: 3.000
-R$</span><span style='font-size:12.0pt;font-family:"Times New Roman",serif;
-mso-fareast-font-family:"Times New Roman"'><o:p></o:p></span></p>
-
-<p class=MsoNormal><o:p>&nbsp;</o:p></p>
-
 Objetivos deste Projeto
 ESPECÍFICO: Desenvolver um portfólio sobre o desenvolvedor Eduardo Feitosa, incluindo suas habilidades, projetos realizados e cursos extracurriculares.
 
