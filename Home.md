@@ -75,7 +75,7 @@ Diante disso, o projeto deve incluir:
 
 | Risco | Probabilidade | Impacto | Ações de Mitigação |
 | :--- | :--- | :--- | :--- |
-| Design não responsivo | Média | Alto | Atrasar o lançamento para adaptar a Landing Page para diferentes dispositivos |
+| Design não responsivo | Média | Alto | Alterar o período de tempo de algumas tarefas, de modo que seja possível adaptar a Landing Page para diferentes dispositivos |
 | Alterações constantes | Baixa | Alto | Definir o escopo definitivo para continuar o desenvolvimento do projeto |
 | Problemas nos dispositivos | Média | Alto | Ocasiona atrasos no andamento do projeto e custos de reparo para o dispositivos |
 
